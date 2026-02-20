@@ -5,8 +5,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/BerylCAtieno/quickfire-backend/config"
-	"github.com/BerylCAtieno/quickfire-backend/internal/models"
+	"github.com/berylxo/quickfire-backend/config"
+	"github.com/berylxo/quickfire-backend/internal/models"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )
