@@ -6,10 +6,10 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/BerylCAtieno/quickfire-backend/config"
-	"github.com/BerylCAtieno/quickfire-backend/internal/database"
-	"github.com/BerylCAtieno/quickfire-backend/internal/middleware"
-	"github.com/BerylCAtieno/quickfire-backend/internal/routes"
+	"github.com/berylxo/quickfire-backend/config"
+	"github.com/berylxo/quickfire-backend/internal/database"
+	"github.com/berylxo/quickfire-backend/internal/middleware"
+	"github.com/berylxo/quickfire-backend/internal/routes"
 )
 
 func main() {

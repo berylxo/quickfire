@@ -4,7 +4,7 @@ package utils
 import (
 	"time"
 
-	"github.com/BerylCAtieno/quickfire-backend/config"
+	"github.com/berylxo/quickfire-backend/config"
 	"github.com/golang-jwt/jwt/v5"
 )
 

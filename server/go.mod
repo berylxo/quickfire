@@ -1,4 +1,4 @@
-module github.com/BerylCAtieno/quickfire-backend
+module github.com/berylxo/quickfire-backend
 
 go 1.23
 

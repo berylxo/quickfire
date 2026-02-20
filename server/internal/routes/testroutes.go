@@ -1,7 +1,7 @@
 package routes
 
 import (
-	"github.com/BerylCAtieno/quickfire-backend/internal/handlers" // Import your handlers package
+	"github.com/berylxo/quickfire-backend/internal/handlers" // Import your handlers package
 
 	"github.com/gin-gonic/gin"
 )
